@@ -1,0 +1,25 @@
+# Visual Studio / .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.cache
+*.userprefs
+*.pidb
+TestResults/
+
+# Build output
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+out/
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
